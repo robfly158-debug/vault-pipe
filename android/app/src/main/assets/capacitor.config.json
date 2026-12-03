@@ -1,0 +1,5 @@
+{
+	"appId": "app.vaultpipe.editor",
+	"appName": "Vault Pipe",
+	"webDir": ".vercel/output/static"
+}

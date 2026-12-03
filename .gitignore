@@ -1,0 +1,8 @@
+
+# never commit signing keys or local settings
+*.keystore
+*.jks
+local.properties
+.env*
+node_modules/
+.vercel/

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Vault Pipe</string>
+    <string name="title_activity_main">Vault Pipe</string>
+    <string name="package_name">app.vaultpipe.editor</string>
+    <string name="custom_url_scheme">app.vaultpipe.editor</string>
+</resources>

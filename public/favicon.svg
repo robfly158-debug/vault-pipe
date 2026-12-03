@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Vault Pipe">
+  <rect width="32" height="32" rx="6" fill="#1A1A1A"/>
+  <rect x="3" y="3" width="26" height="7" rx="2" fill="#A15C2E"/>
+  <rect x="3" y="8" width="26" height="2" fill="#A15C2E"/>
+  <rect x="4" y="13" width="11" height="15" rx="2" fill="#F2EDE6"/>
+  <rect x="17" y="13" width="11" height="15" rx="2" fill="#C4B6A8"/>
+  <rect x="15" y="13" width="2" height="15" rx="1" fill="#A15C2E"/>
+</svg>
